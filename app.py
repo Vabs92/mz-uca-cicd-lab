@@ -14,5 +14,5 @@ class Handler(BaseHTTPRequestHandler):
         self.wfile.write(body.encode())
 
 
-if __name__ == "__main__":
+if __ name __ == "__ main __":
     HTTPServer(("0.0.0.0", 8000), Handler).serve_forever()
